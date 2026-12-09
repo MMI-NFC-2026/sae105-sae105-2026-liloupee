@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120">
+  <rect width="360" height="120" rx="22" fill="#fffaf2"/>
+  <path d="M43 32h42l-4 60H47z" fill="#ffe06b" stroke="#1f1a33" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M85 45h11a14 14 0 0 1 0 28H83" fill="none" stroke="#1f1a33" stroke-linecap="round" stroke-width="5"/>
+  <path d="M48 47h34M51 58h30M52 69h28" stroke="#ffb05a" stroke-width="5"/>
+  <text x="112" y="55" fill="#1f1a33" font-family="Trebuchet MS, sans-serif" font-size="21" font-weight="800">BRASSERIE</text>
+  <text x="112" y="81" fill="#6d35d9" font-family="Trebuchet MS, sans-serif" font-size="19" font-weight="800" letter-spacing="1">DE LA CENTRALE</text>
+</svg>

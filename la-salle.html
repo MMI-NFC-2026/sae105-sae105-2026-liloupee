@@ -17,8 +17,14 @@
     <h1>La salle</h1>
     <p>Haute Tension est une salle de musiques actuelles associative, installée depuis 2010 dans l’ancienne centrale électrique de Valentigney : 60 concerts par an, six studios de répétition et une école de musique.</p>
     <section aria-labelledby="video"><h2 id="video">Les coulisses d’un concert</h2>
-      <p>Une vidéo de deux minutes sous-titrée sera intégrée ici après sélection et vérification de la ressource Pexels.</p>
-      <p><a href="https://www.pexels.com/search/videos/concert%20backstage%20band/">Rechercher une vidéo de coulisses de concert sur Pexels</a></p>
+      <figure class="media-figure">
+        <video controls preload="metadata" playsinline aria-describedby="video-caption">
+          <source src="medias/backstage-concert.mp4" type="video/mp4">
+          <track kind="captions" src="medias/backstage-concert.fr.vtt" srclang="fr" label="Français" default>
+          Votre navigateur ne prend pas en charge la vidéo HTML5.
+        </video>
+        <figcaption id="video-caption">Extrait de répétition de 12 secondes. Vidéo d’Artem Podrez sur <a href="https://www.pexels.com/video/6274270/">Pexels</a>.</figcaption>
+      </figure>
     </section>
     <section aria-labelledby="histoire"><h2 id="histoire">Notre histoire</h2>
       <p>Pendant trente ans, la centrale a fourni l’électricité des usines de la vallée. Fermée en 1992, elle a été rachetée par la commune, puis confiée à une association de musiciens qui cherchaient un lieu pour répéter.</p>
@@ -29,7 +35,12 @@
       <ul><li>Sandrine Marchal — Directrice</li><li>Yanis Belkacem — Programmateur</li><li>Claire Petitjean — Responsable de l’action culturelle</li></ul>
     </section>
     <section aria-labelledby="partenaires"><h2 id="partenaires">Nos partenaires</h2>
-      <ul><li>Radio Vallée FM</li><li>Brasserie de la Centrale</li><li>École de musique Croche-Pied</li><li>Lycée des Métiers du Son</li></ul>
+      <ul class="partner-list">
+        <li><figure><img src="medias/logo-radio-vallee-fm.svg" alt="" width="360" height="120" loading="lazy"><figcaption>Radio Vallée FM</figcaption></figure></li>
+        <li><figure><img src="medias/logo-brasserie-centrale.svg" alt="" width="360" height="120" loading="lazy"><figcaption>Brasserie de la Centrale</figcaption></figure></li>
+        <li><figure><img src="medias/logo-ecole-croche-pied.svg" alt="" width="360" height="120" loading="lazy"><figcaption>École de musique Croche-Pied</figcaption></figure></li>
+        <li><figure><img src="medias/logo-lycee-metiers-son.svg" alt="" width="360" height="120" loading="lazy"><figcaption>Lycée des Métiers du Son</figcaption></figure></li>
+      </ul>
     </section>
   </main>
   <footer><p><strong>Haute Tension</strong><br>Salle de musiques actuelles</p><address>3 rue de la Centrale, 25700 Valentigney<br><a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a><br><a href="tel:+33353010055">03 53 01 00 55</a></address><p>Billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p><nav aria-label="Navigation de pied de page"><ul><li><a href="concerts.html">La programmation</a></li><li><a href="la-salle.html">La salle</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></nav><small>© 2027 Haute Tension — association loi 1901</small></footer>

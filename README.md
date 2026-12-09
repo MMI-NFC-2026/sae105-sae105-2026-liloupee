@@ -27,6 +27,7 @@
 
 Les pages sont en HTML sémantique. Les images du dossier `medias/` sont fournies en JPEG et limitées à 1 920 px sur leur plus grand côté.
 Le système visuel, l’en-tête, la navigation et le pied de page sont définis dans `styles.css`. La page d’accueil reprend la palette crème, pêche, violet et jaune de la maquette; sa mise en page s’adapte aux écrans mobiles.
+La page « La salle » présente quatre logos dessinés pour les partenaires fictifs et une vidéo Pexels sous-titrée. La page Contact affiche une carte indicative d’OpenStreetMap ; l’adresse exacte n’y est pas repérée. Les crédits et licences sont détaillés dans `CREDITS.md`.
 
 ## Lancer le site en local
 

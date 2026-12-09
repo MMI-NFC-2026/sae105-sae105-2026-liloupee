@@ -258,6 +258,74 @@ main > section > figure figcaption {
   font-size: var(--text-sm);
 }
 
+main .media-figure,
+main .access-map {
+  margin: var(--space-3) 0;
+}
+
+main .media-figure video,
+main .access-map iframe {
+  display: block;
+  width: 100%;
+  max-width: 56rem;
+  border-radius: var(--radius-card);
+}
+
+main .media-figure video {
+  height: auto;
+  background: #1f1a33;
+}
+
+main .access-map iframe {
+  height: min(65vh, 31.25rem);
+  min-height: 18rem;
+  border: 0;
+}
+
+main .media-figure figcaption,
+main .access-map figcaption {
+  margin-top: var(--space-1);
+  color: #5a566b;
+  font-size: var(--text-sm);
+}
+
+.partner-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner-list li {
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.partner-list figure {
+  display: grid;
+  height: 100%;
+  align-content: center;
+  justify-items: center;
+  gap: var(--space-1);
+  margin: 0;
+}
+
+.partner-list img {
+  width: min(100%, 17rem);
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: contain;
+}
+
+.partner-list figcaption {
+  font-weight: 700;
+  text-align: center;
+}
+
 main > figure blockquote {
   margin: 0;
   padding: var(--space-3);

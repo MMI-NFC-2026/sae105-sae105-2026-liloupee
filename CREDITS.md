@@ -17,3 +17,12 @@ Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les expor
 | `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Abigail Lynn](https://unsplash.com/@shmabbss?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/crowd-of-people-at-concert-rdmJc2Os4EM?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [Yvette de Wit](https://unsplash.com/@yvettedewit?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/stage-light-front-of-audience-NYrVisodQ2M?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Romina veliz](https://unsplash.com/@rominaveliz?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-controlling-dj-controller-DGKJzOmjyS4?utm_source=sae105_kit&utm_medium=referral) |
+
+## Autres médias
+
+| Fichier | Emplacement | Crédit |
+|---|---|---|
+| `backstage-concert.mp4` | La salle · vidéo | Vidéo d’[Artem Podrez](https://www.pexels.com/@artem-podrez/) sur [Pexels](https://www.pexels.com/video/6274270/), utilisée selon la [licence Pexels](https://www.pexels.com/license/). Extrait de 12 secondes. |
+| `backstage-concert.fr.vtt` | La salle · sous-titres | Sous-titre descriptif rédigé pour le projet. |
+| Carte interactive intégrée dans `contact.html` | Contact · plan indicatif | Carte [OpenStreetMap](https://www.openstreetmap.org/copyright), © les contributeurs OpenStreetMap, sous licence [ODbL](https://opendatacommons.org/licenses/odbl/). Vue centrée sur Valentigney, sans repère d’adresse. |
+| `logo-radio-vallee-fm.svg`, `logo-brasserie-centrale.svg`, `logo-ecole-croche-pied.svg`, `logo-lycee-metiers-son.svg` | La salle · partenaires | Logos originaux dessinés pour ce projet, les partenaires étant fictifs. |

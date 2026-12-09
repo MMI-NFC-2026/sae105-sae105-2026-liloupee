@@ -18,7 +18,7 @@ Pas commencé : le système visuel et le défi ludique (cartes inclinées, trans
 Structure sémantique, lien d’évitement, navigation nommée, fil d’Ariane, `aria-current`, attributs `alt`, contrôles de formulaire associés à leurs libellés et mention explicite des lumières stroboscopiques. À contrôler avec un lecteur d’écran et au clavier après la mise en forme.
 
 ## Le poids des pages
-Les onze images ont été réexportées en JPEG, qualité 88, sans agrandissement. Vérification faite : le plus grand côté de chacune mesure au plus 1 920 px. La vidéo de deux minutes sous-titrée et le plan d’accès ne sont pas fournis dans le dépôt ; ne pas inventer leur contenu.
+Les onze photos ont été réexportées en JPEG, qualité 88, sans agrandissement. Vérification faite : le plus grand côté de chacune mesure au plus 1 920 px. Une vidéo Pexels de 12 secondes (7,5 Mo) est intégrée avec un sous-titre descriptif ; elle reste plus courte que les deux minutes demandées dans le contenu. La carte OpenStreetMap intégrée est indicative : l’adresse exacte n’a pas pu être géolocalisée, aucun repère précis n’est ajouté. Les crédits figurent dans `CREDITS.md` et les mentions légales.
 
 ## Le JavaScript
 Pas nécessaire au jalon du mercredi matin. Le formulaire et les filtres restent statiques et sont signalés comme tels dans le README.

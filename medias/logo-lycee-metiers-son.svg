@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120">
+  <rect width="360" height="120" rx="22" fill="#fffaf2"/>
+  <path d="M22 61h14l9-21 13 42 13-54 13 68 13-47 10 12h10" fill="none" stroke="#6d35d9" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <text x="132" y="48" fill="#1f1a33" font-family="Trebuchet MS, sans-serif" font-size="16" font-weight="800">LYCÉE DES</text>
+  <text x="132" y="71" fill="#1f1a33" font-family="Trebuchet MS, sans-serif" font-size="16" font-weight="800">MÉTIERS DU</text>
+  <text x="132" y="96" fill="#6d35d9" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="800" letter-spacing="2">SON</text>
+</svg>

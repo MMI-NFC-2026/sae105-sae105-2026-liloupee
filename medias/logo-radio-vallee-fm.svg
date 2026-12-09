@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120">
+  <rect width="360" height="120" rx="22" fill="#fffaf2"/>
+  <g fill="none" stroke="#6d35d9" stroke-linecap="round" stroke-width="8">
+    <path d="M37 69a26 26 0 0 1 36 0"/>
+    <path d="M27 57a41 41 0 0 1 56 0"/>
+    <path d="M17 45a56 56 0 0 1 76 0"/>
+  </g>
+  <circle cx="55" cy="82" r="6" fill="#ffb05a"/>
+  <text x="105" y="61" fill="#1f1a33" font-family="Trebuchet MS, sans-serif" font-size="27" font-weight="800">VALLÉE FM</text>
+  <text x="107" y="87" fill="#6d35d9" font-family="Trebuchet MS, sans-serif" font-size="14" font-weight="700" letter-spacing="3">RADIO LOCALE</text>
+</svg>

@@ -26,7 +26,7 @@
 - [Mentions légales](mentions-legales.html)
 
 Les pages sont en HTML sémantique. Les images du dossier `medias/` sont fournies en JPEG et limitées à 1 920 px sur leur plus grand côté.
-Le système visuel, l’en-tête, la navigation et le pied de page sont définis dans `styles.css`; la page d’accueil est mise en forme et adaptée aux écrans mobiles.
+Le système visuel, l’en-tête, la navigation et le pied de page sont définis dans `styles.css`. La page d’accueil reprend la palette crème, pêche, violet et jaune de la maquette; sa mise en page s’adapte aux écrans mobiles.
 
 ## Lancer le site en local
 

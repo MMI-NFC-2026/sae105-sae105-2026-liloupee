@@ -15,4 +15,22 @@
 - **URL du site** :
 - **URL Figma** : https://www.figma.com/design/K6Sa2sFkjuj8LkahgXGrYQ
 
+## Pages
+
+- [Accueil](index.html)
+- [La programmation](concerts.html)
+- [Les Abeilles Électriques](les-abeilles-electriques.html)
+- [Nila](nila.html)
+- [La salle](la-salle.html)
+- [Contact](contact.html)
+- [Mentions légales](mentions-legales.html)
+
+Les pages sont en HTML sémantique. Les images du dossier `medias/` sont fournies en JPEG et limitées à 1 920 px sur leur plus grand côté.
+
+## Lancer le site en local
+
+Ouvrir `index.html` dans un navigateur. Le formulaire de contact et les filtres sont des interfaces HTML statiques ; ils nécessitent un traitement côté serveur ou du JavaScript pour fonctionner réellement.
+
+L’adresse publique du site et les coordonnées de l’hébergeur seront ajoutées après la mise en ligne.
+
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.

@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="styles.css">
   <title>Haute Tension — Salle de musiques actuelles</title>
 </head>
-<body  
+<body>
   <a href="#contenu">Aller au contenu</a> 
   <header>
     <a href="index.html" aria-label="Haute Tension, accueil">Haute Tension</a>
@@ -32,9 +32,14 @@
     <section class="concert-preview" aria-labelledby="prochains-concerts">
       <h2 id="prochains-concerts">Les prochains concerts</h2>
       <p>Billets en vente à la billetterie, et sur place les soirs de concert dans la limite des places disponibles.</p>
-      <ul>
+      <nav class="carousel-controls" aria-label="Contrôles du carrousel">
+        <button type="button" data-carousel-previous aria-controls="concert-carousel" aria-label="Afficher les concerts précédents" disabled>←</button>
+        <p data-carousel-status aria-live="polite">Concerts 1 à 2 sur 3</p>
+        <button type="button" data-carousel-next aria-controls="concert-carousel" aria-label="Afficher les concerts suivants">→</button>
+      </nav>
+      <ul class="concert-carousel" id="concert-carousel" aria-label="Les trois prochains concerts">
         <li>
-          <article>
+          <article class="concert-card">
             <a href="les-abeilles-electriques.html">
               <img src="medias/item-1-les-abeilles-electriques.jpg" alt="Une guitariste sur scène, sous des lumières chaudes." width="1920" height="1280" loading="lazy">
               <p>Rock</p><h3>Les Abeilles Électriques</h3>
@@ -43,16 +48,16 @@
           </article>
         </li>
         <li>
-          <article>
+          <article class="concert-card">
             <a href="nila.html">
               <img src="medias/item-2-nila.jpg" alt="Des machines et des synthétiseurs éclairés." width="1920" height="1280" loading="lazy">
-              <p>Électro</p><h3>Nila</h3>
+              <p>Électro</p><p class="concert-status">Complet</p><h3>Nila</h3>
               <p><time datetime="2027-01-16T22:00">Sam. 16 janv. · 22 h</time><br>Grande salle · 15 €</p>
             </a>
           </article>
         </li>
         <li>
-          <article>
+          <article class="concert-card">
             <a href="concerts.html">
               <img src="medias/item-3-kassim-et-la-fanfare-du-nord.jpg" alt="Des cuivres sur scène." width="1920" height="1080" loading="lazy">
               <p>Jazz</p><h3>Kassim et la Fanfare du Nord</h3>
@@ -96,5 +101,6 @@
     </nav>
     <small>© 2027 Haute Tension — association loi 1901</small>
   </footer>
+  <script src="carousel.js" defer></script>
 </body>
 </html>

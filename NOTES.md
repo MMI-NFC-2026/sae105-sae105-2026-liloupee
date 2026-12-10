@@ -12,7 +12,7 @@ Créé les sept pages prévues avec en-têtes et pieds de page cohérents, navig
 Système de couleurs, polices de repli, échelle typographique et espacements centralisés dans `styles.css`. En-tête, navigation, pied de page et accueil mis en forme avec une mise en page responsive. La maquette Figma demande une connexion ; la palette et la composition sont donc une interprétation de la charte Ludique du kit.
 
 ## Le défi de ma charte
-Les micro-interactions dédiées (cartes inclinées qui se redressent et étapes numérotées avec `counter()`) restent à réaliser jeudi. La feuille de style prévoit déjà une préférence `prefers-reduced-motion`.
+Les cartes de concerts s’inclinent légèrement puis se redressent au survol ou au focus clavier. Les étapes de l’accueil sont numérotées avec `counter()`. Les transitions sont désactivées en cas de préférence `prefers-reduced-motion`.
 
 ## L’accessibilité
 Structure sémantique, lien d’évitement, navigation nommée, fil d’Ariane, `aria-current`, attributs `alt`, contrôles de formulaire associés à leurs libellés et mention explicite des lumières stroboscopiques. Vérifié au clavier : le lien d’évitement apparaît au focus. La mise en page a été testée à 390, 768 et 1 440 px sans débordement horizontal ; un contrôle avec lecteur d’écran reste à faire.
@@ -21,6 +21,6 @@ Structure sémantique, lien d’évitement, navigation nommée, fil d’Ariane, 
 Les onze photos ont été réexportées en JPEG, qualité 88, sans agrandissement. Vérification faite : le plus grand côté de chacune mesure au plus 1 920 px. Une vidéo Pexels de 12 secondes (7,5 Mo) est intégrée avec un sous-titre descriptif ; elle reste plus courte que les deux minutes demandées dans le contenu. La carte OpenStreetMap intégrée est indicative : l’adresse exacte n’a pas pu être géolocalisée, aucun repère précis n’est ajouté. Les crédits figurent dans `CREDITS.md` et les mentions légales.
 
 ## Le JavaScript
-Pas nécessaire au jalon du mercredi matin. Le formulaire et les filtres restent statiques et sont signalés comme tels dans le README.
+Un carrousel sans défilement automatique a été ajouté à l’accueil : les boutons précédent/suivant déplacent les cartes, l’état des boutons et le texte de position sont mis à jour, et le défilement tactile reste disponible. Le formulaire et les filtres restent statiques et sont signalés comme tels dans le README.
 
 ## L’IA

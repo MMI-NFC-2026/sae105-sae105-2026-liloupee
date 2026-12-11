@@ -492,6 +492,120 @@ main > ul.concert-list {
   font-size: var(--text-sm);
 }
 
+.gallery-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-card);
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.gallery-trigger img {
+  transition: filter 160ms ease, transform 160ms ease;
+}
+
+.gallery-trigger:hover img {
+  filter: brightness(0.92);
+}
+
+.gallery-trigger:active img {
+  transform: scale(0.995);
+}
+
+.gallery-dialog {
+  width: min(92vw, 68rem);
+  max-width: none;
+  max-height: 92vh;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-card);
+  background: var(--color-ink);
+  color: #fff;
+  box-shadow: 0 1.5rem 4rem rgb(31 26 51 / 45%);
+}
+
+.gallery-dialog::backdrop {
+  background: rgb(31 26 51 / 88%);
+  backdrop-filter: blur(0.25rem);
+}
+
+.gallery-dialog > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.gallery-dialog__content {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+  max-height: 92vh;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+.gallery-dialog__content > img {
+  width: 100%;
+  height: min(72vh, 48rem);
+  object-fit: contain;
+}
+
+.gallery-dialog__caption {
+  max-width: 55rem;
+  margin: var(--space-2) auto 0;
+  text-align: center;
+  font-size: var(--text-sm);
+}
+
+.gallery-dialog__close,
+.gallery-dialog__controls button {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-yellow);
+  color: var(--color-ink);
+  font-size: 1.5rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.gallery-dialog__close {
+  position: absolute;
+  z-index: 1;
+  top: var(--space-2);
+  right: var(--space-2);
+}
+
+.gallery-dialog__controls {
+  position: absolute;
+  top: 50%;
+  right: var(--space-2);
+  left: var(--space-2);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.gallery-dialog__controls button {
+  pointer-events: auto;
+}
+
+.gallery-dialog__close:hover,
+.gallery-dialog__controls button:hover {
+  background: #fff;
+}
+
 .event-details,
 .event-highlights,
 .event-accessibility,

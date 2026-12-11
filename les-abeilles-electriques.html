@@ -17,7 +17,7 @@
     <p>Rock</p>
     <h1>Les Abeilles Électriques</h1>
     <p>Quatre musiciennes de Besançon, des guitares saturées et des refrains qu’on chante dès le deuxième couplet. Leur premier album, <em>Essaim</em>, sort ce printemps.</p>
-    <figure class="event-hero"><img src="medias/item-1-les-abeilles-electriques.jpg" alt="Une guitariste des Abeilles Électriques sur scène, sous des lumières chaudes." width="1920" height="1280">
+    <figure class="event-hero"><button class="gallery-trigger" type="button" data-gallery-item aria-label="Afficher la photo en grand"><img src="medias/item-1-les-abeilles-electriques.jpg" alt="Une guitariste des Abeilles Électriques sur scène, sous des lumières chaudes." width="1920" height="1280"></button>
       <figcaption>Les Abeilles Électriques en répétition, dans la salle du Club.</figcaption></figure>
     <section class="event-details" aria-labelledby="infos">
       <h2 id="infos">Infos pratiques</h2>
@@ -38,13 +38,26 @@
       <p>La grande salle est accessible en fauteuil, avec une plateforme surélevée près de la régie. Signalez-vous à la billetterie : une place vous est réservée, avec votre accompagnant.</p>
     </section>
     <section class="event-gallery" aria-labelledby="images"><h2 id="images">En images</h2>
-      <figure><img src="medias/fiche-1-galerie-1.jpg" alt="Une batterie sur scène en contre-jour." width="1280" height="1920" loading="lazy"></figure>
-      <figure><img src="medias/fiche-1-galerie-2.jpg" alt="Le public pendant un concert rock." width="1920" height="1440" loading="lazy"></figure>
+      <figure><button class="gallery-trigger" type="button" data-gallery-item aria-label="Afficher la photo en grand"><img src="medias/fiche-1-galerie-1.jpg" alt="Une batterie sur scène en contre-jour." width="1280" height="1920" loading="lazy"></button></figure>
+      <figure><button class="gallery-trigger" type="button" data-gallery-item aria-label="Afficher la photo en grand"><img src="medias/fiche-1-galerie-2.jpg" alt="Le public pendant un concert rock." width="1920" height="1440" loading="lazy"></button></figure>
     </section>
     <section aria-labelledby="autre-concert"><h2 id="autre-concert">Un autre concert ?</h2>
       <article class="concert-card"><a href="nila.html"><img src="medias/item-2-nila.jpg" alt="Des machines et des synthétiseurs éclairés." width="1920" height="1280" loading="lazy"><p>Électro</p><p class="concert-status">Complet</p><h3>Nila</h3><p><time datetime="2027-01-16T22:00">Sam. 16 janv. · 22 h</time><br>Grande salle · 15 €</p></a></article>
     </section>
   </main>
+  <dialog class="gallery-dialog" data-gallery-dialog aria-labelledby="gallery-title">
+    <h2 id="gallery-title">Galerie photos</h2>
+    <div class="gallery-dialog__content">
+      <button class="gallery-dialog__close" type="button" data-gallery-close aria-label="Fermer la galerie">×</button>
+      <img src="medias/item-1-les-abeilles-electriques.jpg" alt="" data-gallery-image>
+      <p class="gallery-dialog__caption" data-gallery-caption></p>
+      <div class="gallery-dialog__controls">
+        <button type="button" data-gallery-previous aria-label="Photo précédente">←</button>
+        <button type="button" data-gallery-next aria-label="Photo suivante">→</button>
+      </div>
+    </div>
+  </dialog>
   <footer><p><strong>Haute Tension</strong><br>Salle de musiques actuelles</p><address>3 rue de la Centrale, 25700 Valentigney<br><a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a><br><a href="tel:+33353010055">03 53 01 00 55</a></address><p>Billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p><nav aria-label="Navigation de pied de page"><ul><li><a href="concerts.html">La programmation</a></li><li><a href="la-salle.html">La salle</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></nav><small>© 2027 Haute Tension — association loi 1901</small></footer>
+  <script src="gallery.js" defer></script>
 </body>
 </html>

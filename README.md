@@ -12,7 +12,7 @@
 
 - **Nom** : Lilou POVEDA
 - **Groupe** : Gr A2
-- **URL du site** : https://hautetension.netlify.app
+- **URL du site** : sae105.povedalilou.fr
 - **URL Figma** : https://www.figma.com/design/K6Sa2sFkjuj8LkahgXGrYQ
 
 ## Pages

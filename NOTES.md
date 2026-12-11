@@ -24,3 +24,4 @@ Les onze photos ont été réexportées en JPEG, qualité 88, sans agrandissemen
 Un carrousel sans défilement automatique a été ajouté à l’accueil : les boutons précédent/suivant déplacent les cartes, l’état des boutons et le texte de position sont mis à jour, et le défilement tactile reste disponible. Le formulaire et les filtres restent statiques et sont signalés comme tels dans le README.
 
 ## L’IA
+L'IA m'a aidé pour la partie de jeudi sur les points où je bloquais et je lui ai demandé de verifier mon travail et de corriger ce qu'il n'allait pas.

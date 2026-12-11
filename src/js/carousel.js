@@ -1,3 +1,4 @@
+// Page : index.html
 const carousel = document.querySelector("#concert-carousel");
 
 if (carousel) {

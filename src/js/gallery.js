@@ -1,3 +1,4 @@
+// Pages : les-abeilles-electriques.html, nila.html
 const dialog = document.querySelector("[data-gallery-dialog]");
 
 if (dialog) {

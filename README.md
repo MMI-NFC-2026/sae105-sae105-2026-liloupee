@@ -24,6 +24,7 @@
 - [La salle](la-salle.html)
 - [Contact](contact.html)
 - [Mentions légales](mentions-legales.html)
+- [Page 404](404.html)
 
 Les pages sont en HTML sémantique. Les images du dossier `medias/` sont fournies en JPEG et limitées à 1 920 px sur leur plus grand côté.
 Le système visuel, l’en-tête, la navigation, le pied de page et les pages intérieures sont définis dans `styles.css`. La page d’accueil reprend la palette crème, pêche, violet et jaune de la maquette; sa mise en page s’adapte aux écrans mobiles. Les cartes de concerts s’inclinent légèrement et se redressent au survol ou au focus, et les étapes sont numérotées avec un compteur CSS.

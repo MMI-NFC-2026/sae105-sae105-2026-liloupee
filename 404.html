@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="La page demandée n’existe pas ou n’est plus disponible sur Haute Tension.">
+  <link rel="stylesheet" href="styles.css">
+  <title>Page introuvable — Haute Tension</title>
+</head>
+<body>
+  <a href="#contenu">Aller au contenu</a>
+  <header>
+    <a href="index.html" aria-label="Haute Tension, accueil">Haute Tension</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="concerts.html">La programmation</a></li>
+        <li><a href="la-salle.html">La salle</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="legal-nav-link" href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="error-main" id="contenu">
+    <section class="error-page" aria-labelledby="titre-erreur">
+      <p class="error-page__code">404</p>
+      <h1 id="titre-erreur">Cette page a sauté les plombs</h1>
+      <p class="error-page__intro">Il semblerait que cette page n’existe pas ou a été déplacée. Cherchez un concert ou retournez sur la page d’accueil.</p>
+      <form class="error-page__search" action="concerts.html" method="get">
+        <label for="recherche">Cherchez un artiste ou un groupe</label>
+        <div>
+          <input id="recherche" name="q" type="search" placeholder="Nom du groupe ou artiste">
+          <button type="submit">Rechercher <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <nav class="error-page__links" aria-label="Liens utiles">
+        <p>Ou repartez d’ici</p>
+        <ul>
+          <li><a href="concerts.html">La programmation</a></li>
+          <li><a href="contact.html">Nous contacter</a></li>
+          <li><a href="index.html">Retour à l’accueil</a></li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+  <footer>
+    <p><strong>Haute Tension</strong><br>Salle de musiques actuelles</p>
+    <address>3 rue de la Centrale, 25700 Valentigney<br>
+      <a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a><br>
+      <a href="tel:+33353010055">03 53 01 00 55</a>
+    </address>
+    <p>Billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+    <nav aria-label="Navigation de pied de page">
+      <ul>
+        <li><a href="concerts.html">La programmation</a></li>
+        <li><a href="la-salle.html">La salle</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <small>© 2027 Haute Tension — association loi 1901</small>
+  </footer>
+</body>
+</html>
